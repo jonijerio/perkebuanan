@@ -1,0 +1,6 @@
+{
+  "name": "Wardian Conservatory",
+  "description": "Interactive 3D Victorian Wardian glass terrarium with procedural tropical flora, 24-hour day/night lighting, and weather controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
